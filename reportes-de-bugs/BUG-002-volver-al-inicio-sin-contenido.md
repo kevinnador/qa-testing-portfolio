@@ -36,6 +36,16 @@ La navegación se interrumpe. El usuario puede continuar usando el menú.
 ## Evidencia
 
 
+## Corrección
+
+El botón "Volver al inicio" ahora navega a `/inicio` en lugar de `/`.
+
+## Retest
+
+- **Fecha:** 01/01/2027. Se agregó `vercel.json` y se repitieron los pasos: .|
+- **Resultado:** Aprobado. El botón muestra la página de inicio.
+
+
 
 https://github.com/user-attachments/assets/8f6ec97b-6e30-4646-9a22-e4081e9d307d
 
