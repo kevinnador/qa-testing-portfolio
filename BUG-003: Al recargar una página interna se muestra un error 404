@@ -1,0 +1,38 @@
+# BUG-003: Al recargar una página interna se muestra un error 404
+
+| Campo | Detalle |
+|---|---|
+| **ID** | BUG-003 |
+| **Severidad** | Alta |
+| **Prioridad** | Alta |
+| **Estado** | Abierto |
+| **Caso de prueba** | CP-005 |
+| **Entorno** | Windows 11 64-bit · Opera GX, canal Early Access (core 142.0.6098.68, Chromium 159.0.8154.108) · https://pagina-react-l1pc67npe-kevinnadors-projects.vercel.app |
+| **Fecha** | `[FECHA DE DETECCIÓN]` |
+| **Reportado por** | Kevin Nador |
+
+## Precondiciones
+
+El sitio publicado está abierto en el navegador.
+
+## Pasos para reproducir
+
+1. Ir a `/inicio`.
+2. Desde el menú, entrar a "Granos".
+3. Recargar la página (F5).
+
+## Resultado esperado
+
+La página se recarga y vuelve a mostrar la categoría "Granos".
+
+## Resultado obtenido
+
+Se muestra la pantalla de error de Vercel "This page doesn't exist", con el código `404 NOT_FOUND`. Ocurre también al recargar otras páginas internas.
+
+## Impacto
+
+El usuario pierde la pantalla en la que estaba y sale de la aplicación. Tampoco puede confiar en enlaces guardados o compartidos a páginas internas.
+
+## Evidencia
+
+
