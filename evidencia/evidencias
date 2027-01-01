@@ -1,0 +1,7 @@
+Capturas y videos de las pruebas realizadas sobre CoffeeCraft.
+
+| Evidencia | Descripción | Bugs relacionados |
+|---|---|---|
+| BUG-001 | Un usuario invitado accede al panel de administración desde `/admin`. | BUG-001 |
+| BUG-002 | El botón "Volver al inicio" lleva a una página sin contenido. También forma parte de la evidencia del BUG-003. | BUG-002, BUG-003 |
+| BUG-003 | Al recargar una página interna aparece el error 404. | BUG-003 |
