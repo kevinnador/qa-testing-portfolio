@@ -35,6 +35,8 @@ La navegación se interrumpe. El usuario puede continuar usando el menú.
 
 ## Evidencia
 
-`[PEGAR CAPTURA AQUÍ: ../evidencias/coffeecraft/BUG-002.png]`
 
-`[PEGAR ENLACE AL VIDEO: ../evidencias/coffeecraft/BUG-002.mp4]`
+
+https://github.com/user-attachments/assets/8f6ec97b-6e30-4646-9a22-e4081e9d307d
+
+
