@@ -35,6 +35,8 @@ Un usuario sin permisos accede a funciones reservadas para el administrador, que
 
 ## Evidencia
 
-`[PEGAR CAPTURA AQUÍ: ../evidencias/coffeecraft/BUG-001.png]`
+https://github.com/user-attachments/assets/aa3c9a2c-e419-442a-9dc5-c63c7529872a
 
-`[PEGAR ENLACE AL VIDEO: ../evidencias/coffeecraft/BUG-001.mp4]`
+
+
+
