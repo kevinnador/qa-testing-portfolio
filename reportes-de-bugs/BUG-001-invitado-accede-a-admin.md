@@ -8,7 +8,7 @@
 | **Estado** | Abierto |
 | **Caso de prueba** | CP-003 |
 | **Entorno** | Windows 11 64-bit · Opera GX, canal Early Access (core 142.0.6098.68, Chromium 159.0.8154.108) · https://pagina-react-l1pc67npe-kevinnadors-projects.vercel.app |
-| **Fecha** | `[FECHA DE DETECCIÓN]` |
+| **Fecha** | 01/01/2027 |
 | **Reportado por** | Kevin Nador |
 
 ## Precondiciones
